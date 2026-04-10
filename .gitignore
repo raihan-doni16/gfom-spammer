@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local env
+.venv/
+venv/
+
+# Output/debug artifacts (jangan di-push ke GitHub)
+*.json
+*.html
